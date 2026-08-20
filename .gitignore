@@ -58,3 +58,5 @@ coverage/
 *.backup
 *.bak
 *.orig
+# Wrangler local cache
+.wrangler/

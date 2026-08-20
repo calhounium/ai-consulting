@@ -1,0 +1,12 @@
+# Cloudflare Workers config — free tier is enough (100k requests/day).
+name = "x402-markdown"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+[vars]
+# Testnet defaults: switch NETWORK to "base" + a mainnet facilitator to earn real USDC (see README).
+NETWORK = "base-sepolia"
+PRICE_USD = "0.005"
+FACILITATOR_URL = "https://x402.org/facilitator"
+# REQUIRED: your EVM wallet address that receives USDC. The service returns 503 until this is set.
+PAY_TO_ADDRESS = "0x0000000000000000000000000000000000000000"
